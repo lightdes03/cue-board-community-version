@@ -1,0 +1,6 @@
+Cue Board Community Version includes:
+
+- A Java runtime made from Eclipse Temurin 17 (OpenJDK). GNU General Public License, version 2,
+  with the Classpath Exception. Licences: runtime\legal. Source code: https://github.com/adoptium/jdk17u
+- The org.json classes from the Android Open Source Project. Apache License 2.0:
+  https://www.apache.org/licenses/LICENSE-2.0

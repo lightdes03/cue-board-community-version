@@ -1,0 +1,15 @@
+Cue Board Community Version
+Copyright (c) 2026 lightdes. All rights reserved.
+
+You may install and use this program free of charge, including at paid events,
+and share the original, unchanged installer with others for free.
+
+You may not sell it, change it, or present it as your own work.
+
+The program is provided "as is", without warranty of any kind. The author is not
+liable for any loss or damage from using it. Test your whole show before the event.
+You are responsible for having the right to play your music in public.
+
+Open-source parts included in the program keep their own licences, which apply to
+them instead of this one. See NOTICES.txt and the runtime\legal folder in the
+installed program.
